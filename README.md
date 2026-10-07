@@ -15,7 +15,7 @@ This project focuses on fine-grained image classification on the **Oxford 102 Ca
 
 ## 📊 Dataset Description
 
-The dataset used is the [Oxford 102 Category Flower Dataset](https://www.robots.ox.ac.uk/~vgg/data/flowers/102/), consisting of 102 flower categories commonly found in the United Kingdom.
+The dataset used is the [Oxford 102 Category Flower Dataset](https://www.kaggle.com/datasets/nunenuh/pytorch-challange-flower-dataset), consisting of 102 flower categories commonly found in the United Kingdom.
 - **Classes**: 102 categories
 - **Scale**: Between 40 and 258 images per class
 - **Challenges**: Large pose, lighting, and scale variations; high intra-class variance and subtle inter-class differences.
