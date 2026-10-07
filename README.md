@@ -84,18 +84,6 @@ python prediction_code.py
 ```
 
 ---
-
-## 👥 Contributors
-
-**Group 6 (CDS6354 Machine Learning)**
-
-| Student Name | Student ID |
-| :--- | :--- |
-| **Lee Wei Jin** | 1231303466 |
-| **Wong Yi Shan** | 1221102684 |
-| **Eric Man Lik Hong** | 1231301176 |
-| **Siow Zhi Jin** | 1221102059 |
-
 ---
 
 ## 📚 References
