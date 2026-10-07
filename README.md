@@ -20,7 +20,7 @@ The dataset used is the [Oxford 102 Category Flower Dataset](https://www.kaggle.
 - **Scale**: Between 40 and 258 images per class
 - **Challenges**: Large pose, lighting, and scale variations; high intra-class variance and subtle inter-class differences.
 
-> ⚠️ **Note**: Due to GitHub file size limitations, raw datasets (`dataset/`) and preprocessed array dumps (`*.npy`) are excluded from this repository via `.gitignore`. You can obtain the raw images from [Oxford VGG Flowers 102](https://www.kaggle.com/datasets/nunenuh/pytorch-challange-flower-dataset.
+> ⚠️ **Note**: Due to GitHub file size limitations, raw datasets (`dataset/`) and preprocessed array dumps (`*.npy`) are excluded from this repository via `.gitignore`. You can obtain the raw images from [Oxford VGG Flowers 102](https://www.kaggle.com/datasets/nunenuh/pytorch-challange-flower-dataset）.
 
 ---
 
