@@ -1,10 +1,5 @@
 # Oxford 102 Flower Image Classification
 
-> **CDS6354 Machine Learning Course Project**  
-> Group 6 | Class Section: TC1L/T
-
----
-
 ## 📌 Project Overview
 
 This project focuses on fine-grained image classification on the **Oxford 102 Category Flower Dataset**. The objective is to evaluate and compare traditional machine learning approaches against deep learning architectures, ranging from linear baselines to deep convolutional neural networks with transfer learning.
@@ -89,4 +84,3 @@ python prediction_code.py
 ## 📚 References
 - Nilsback, M-E. and Zisserman, A. *Automated flower classification over a large number of classes*. Proceedings of the Indian Conference on Computer Vision, Graphics and Image Processing (2008).
 - Simonyan, K., & Zisserman, A. *Very Deep Convolutional Networks for Large-Scale Image Recognition*. arXiv preprint arXiv:1409.1556 (2014).
-- 
