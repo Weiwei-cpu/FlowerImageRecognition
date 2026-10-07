@@ -1,48 +1,103 @@
-# 102 Category Flower Dataset
-<h3>Maria-Elena Nilsback and Andrew Zisserman</h3>
+# Oxford 102 Flower Image Classification
 
+> **CDS6354 Machine Learning Course Project**  
+> Group 6 | Class Section: TC1L/T
 
+---
 
-## Overview
+## 📌 Project Overview
 
-We have created a 102 category dataset, consisting of 102 flower categories. The flowers chosen to be flower commonly occuring in the United Kingdom. Each class consists of between 40 and 258 images. The details of the categories and the number of images for each class can be found on this category statistics page.
+This project focuses on fine-grained image classification on the **Oxford 102 Category Flower Dataset**. The objective is to evaluate and compare traditional machine learning approaches against deep learning architectures, ranging from linear baselines to deep convolutional neural networks with transfer learning.
 
-The images have large scale, pose and light variations. In addition, there are categories that have large variations within the category and several very similar categories. The dataset is visualized using isomap with shape and colour features.
+### 🎯 Key Objectives
+- Perform **Exploratory Data Analysis (EDA)** and preprocessing on 102 classes of flower images.
+- Develop baseline models using **Logistic Regression** combined with **Principal Component Analysis (PCA)**.
+- Implement an **Artificial Neural Network (ANN)** as an intermediate non-linear model.
+- Apply **Transfer Learning with VGG16** (pre-trained on ImageNet) to achieve high classification accuracy.
+- Evaluate model generalizability, analyze overfitting/underfitting, and generate test set predictions.
 
+---
 
+## 📊 Dataset Description
 
-## Directory Structure
+The dataset used is the [Oxford 102 Category Flower Dataset](https://www.robots.ox.ac.uk/~vgg/data/flowers/102/), consisting of 102 flower categories commonly found in the United Kingdom.
+- **Classes**: 102 categories
+- **Scale**: Between 40 and 258 images per class
+- **Challenges**: Large pose, lighting, and scale variations; high intra-class variance and subtle inter-class differences.
 
+> ⚠️ **Note**: Due to GitHub file size limitations, raw datasets (`dataset/`) and preprocessed array dumps (`*.npy`) are excluded from this repository via `.gitignore`. You can obtain the raw images from [Oxford VGG Flowers 102](https://www.robots.ox.ac.uk/~vgg/data/flowers/102/) or Kaggle.
+
+---
+
+## 🏗️ Project Structure
+
+```bash
+├── Code.ipynb                # Main Jupyter Notebook (EDA, Preprocessing, Models & Evaluation)
+├── vgg16_training.ipynb      # Dedicated training notebook for VGG16 transfer learning
+├── prediction_code.py        # Standalone inference script for test set predictions
+├── sample_submission.csv     # Sample format for submission
+├── Requirement.txt           # Project dependencies & libraries
+├── .gitignore                # Excludes large .npy arrays, checkpoints & datasets
+└── README.md                 # Project documentation
 ```
-> dataset
-	> train
-	> valid
-	> test
-- cat_to_name.json
-- README.md
-- sample_submission.csv
+
+---
+
+## 🔬 Models & Methodology
+
+| Model | Technique | Role |
+| :--- | :--- | :--- |
+| **Logistic Regression** | Flattened vectors + PCA Dimensionality Reduction + L2 Regularization | Baseline linear benchmark |
+| **ANN (Multi-Layer Perceptron)** | Multi-layer architecture with Dropout & Batch Normalization | Non-linear feature representation |
+| **VGG16 (CNN)** | Pre-trained ImageNet weights + Fine-tuning + Data Augmentation | State-of-the-art Deep Learning |
+
+### Preprocessing & Data Augmentation
+- **Image Resizing & Normalization**: Z-score normalization matching ImageNet distributions.
+- **Augmentation (for CNN)**: Random horizontal flips, rotations, and color jitter to improve robustness and reduce overfitting.
+- **PCA (for Classical Models)**: Dimensionality reduction applied to flattened pixel representations to remove redundancy and accelerate convergence.
+
+---
+
+## 🚀 Getting Started
+
+### 1. Prerequisites & Environment Setup
+Clone this repository and set up a Python 3.8+ environment:
+
+```bash
+git clone https://github.com/Weiwei-cpu/<YOUR-REPO-NAME>.git
+cd <YOUR-REPO-NAME>
 ```
 
+Install the required dependencies:
+```bash
+pip install torch torchvision torchaudio scikit-learn pandas numpy matplotlib opencv-python pillow
+```
 
+### 2. Running the Experiments
+- Open and execute **`Code.ipynb`** in Jupyter Notebook or VS Code to reproduce the full pipeline (EDA, Logistic Regression, ANN, and VGG16 evaluation).
+- Run **`vgg16_training.ipynb`** for standalone CNN experiments.
 
-## Visualization of the dataset
+### 3. Generating Predictions
+To generate test set predictions and output `submission.csv`:
+```bash
+python prediction_code.py
+```
 
-We visualize the categories in the dataset using SIFT features as shape descriptors and HSV as colour descriptor. The images are randomly sampled from the category.
+---
 
-![](https://i.imgur.com/Tl6TKUC.png)
+## 👥 Contributors
 
+**Group 6 (CDS6354 Machine Learning)**
 
+| Student Name | Student ID |
+| :--- | :--- |
+| **Lee Wei Jin** | 1231303466 |
+| **Wong Yi Shan** | 1221102684 |
+| **Eric Man Lik Hong** | 1231301176 |
+| **Siow Zhi Jin** | 1221102059 |
 
-## Publications
+---
 
-Nilsback, M-E. and Zisserman, A.
-<a href="https://www.robots.ox.ac.uk/~vgg/publications/2008/Nilsback08/">Automated flower classification over a large number of classes</a>  
-Proceedings of the Indian Conference on Computer Vision, Graphics and Image Processing (2008)
-
-
-
-## Source
-
-* Original source of this data can be found in <a href="https://www.robots.ox.ac.uk/~vgg/data/flowers/102/"> 102 Category Flower Dataset</a>
-* Original readme from author can be found in <a href="https://www.robots.ox.ac.uk/~vgg/data/flowers/102/README.txt">AUTHOR README</a>
-* Directory test is added from another kaggle dataset that can be found in <a href="https://www.kaggle.com/c/oxford-102-flower-pytorch/">Oxford 102 Flower Pytorch</a>
+## 📚 References
+- Nilsback, M-E. and Zisserman, A. *Automated flower classification over a large number of classes*. Proceedings of the Indian Conference on Computer Vision, Graphics and Image Processing (2008).
+- Simonyan, K., & Zisserman, A. *Very Deep Convolutional Networks for Large-Scale Image Recognition*. arXiv preprint arXiv:1409.1556 (2014).
