@@ -1,8 +1,6 @@
 # Oxford 102 Flower Image Classification
 
 > **CDS6354 Machine Learning Course Project**  
-> Group 6 | Class Section: TC1L/T
-
 ---
 
 ## 📌 Project Overview
@@ -82,19 +80,6 @@ To generate test set predictions and output `submission.csv`:
 ```bash
 python prediction_code.py
 ```
-
----
-
-## 👥 Contributors
-
-**Group 6 (CDS6354 Machine Learning)**
-
-| Student Name | Student ID |
-| :--- | :--- |
-| **Lee Wei Jin** | 1231303466 |
-| **Wong Yi Shan** | 1221102684 |
-| **Eric Man Lik Hong** | 1231301176 |
-| **Siow Zhi Jin** | 1221102059 |
 
 ---
 
